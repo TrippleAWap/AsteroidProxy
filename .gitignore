@@ -1,0 +1,14 @@
+*
+
+!*/
+
+!.gitignore
+!.gitattributes
+
+!*.go
+!go.mod
+!go.sum
+!*.md
+!*.ps1
+
+.idea/
